@@ -1,0 +1,12 @@
+torch
+numpy
+matplotlib
+Pillow
+fonttools
+gradio
+gTTS
+pydub
+librosa
+pyworld
+setuptools<81
+requests
